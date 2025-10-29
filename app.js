@@ -17,6 +17,7 @@ mongoose.connect(process.env.DB_URL).then((result) => {
     app.use(
         cors({
             origin: "http://localhost:3001",
+            // origin:"https://credment-frontend.onrender.com",
             credentials: true,
         })
     );
